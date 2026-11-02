@@ -79,28 +79,28 @@ const TOILET_PROJECTS = [
         village: "Tatrav",
         commune: "Svay Chek",
         district: "Angkor Thom",
-        image: "images/toilets/2026-07/toilet-01.webp"
+        image: "images/toilets/2026-06/toilet-01.webp"
       },
       {
         id: 2,
         village: "Bostatrav",
         commune: "Svay Chek",
         district: "Angkor Thom",
-        image: "images/toilets/2026-07/toilet-02.webp"
+        image: "images/toilets/2026-06/toilet-02.webp"
       },
       {
         id: 3,
         village: "Bostatrav",
         commune: "Svay Chek",
         district: "Angkor Thom",
-        image: "images/toilets/2026-07/toilet-03.webp"
+        image: "images/toilets/2026-06/toilet-03.webp"
       },
       {
         id: 4,
         village: "Bostatrav",
         commune: "Svay Chek",
         district: "Angkor Thom",
-        image: "images/toilets/2026-07/toilet-04.webp"
+        image: "images/toilets/2026-06/toilet-04.webp"
       }
     ]
   },
@@ -113,28 +113,62 @@ const TOILET_PROJECTS = [
         village: "Kiriminun",
         commune: "Ampil",
         district: "Prasat Bakong",
-        image: "images/toilets/2026-08/toilet-05.webp"
+        image: "images/toilets/2026-07/toilet-05.webp"
       },
       {
         id: 6,
         village: "Kiriminun",
         commune: "Ampil",
         district: "Prasat Bakong",
-        image: "images/toilets/2026-08/toilet-06.webp"
+        image: "images/toilets/2026-07/toilet-06.webp"
       },
       {
         id: 7,
         village: "Kiriminun",
         commune: "Ampil",
         district: "Prasat Bakong",
-        image: "images/toilets/2026-08/toilet-07.webp"
+        image: "images/toilets/2026-07/toilet-07.webp"
       },
       {
         id: 8,
         village: "Kiriminun",
         commune: "Ampil",
         district: "Prasat Bakong",
-        image: "images/toilets/2026-08/toilet-08.webp"
+        image: "images/toilets/2026-07/toilet-08.webp"
+      }
+    ]
+  },
+  {
+    month: "August",
+    year: 2026,
+    toilets: [
+      {
+        id: 9,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-08/toilet-09.webp"
+      },
+      {
+        id: 10,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-08/toilet-10.webp"
+      },
+      {
+        id: 11,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-08/toilet-11.webp"
+      },
+      {
+        id: 12,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-08/toilet-12.webp"
       }
     ]
   }
