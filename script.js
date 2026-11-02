@@ -324,8 +324,9 @@ function initToiletTimeline() {
     };
   }
 
+  const UPCOMING_MONTHS = 2;
+
   const latestProject = TOILET_PROJECTS[TOILET_PROJECTS.length - 1];
-  const upcoming = latestProject ? getNextMonth(latestProject) : null;
 
   const completedNodes = TOILET_PROJECTS.map((project, index) => `
     <button
@@ -341,15 +342,22 @@ function initToiletTimeline() {
     </button>
   `).join("");
 
-  const upcomingNode = upcoming ? `
-    <div class="toilet-timeline-node is-upcoming" aria-label="${upcoming.month} ${upcoming.year}, upcoming">
-      <span class="toilet-timeline-month">${upcoming.month} ${upcoming.year}</span>
-      <span class="toilet-timeline-dot" aria-hidden="true"></span>
-      <span class="toilet-timeline-count">Upcoming</span>
-    </div>
-  ` : "";
+  let upcomingNodes = "";
+  let nextMonth = latestProject;
 
-  timeline.innerHTML = completedNodes + upcomingNode;
+  for (let i = 0; i < UPCOMING_MONTHS && nextMonth; i++) {
+    nextMonth = getNextMonth(nextMonth);
+
+    upcomingNodes += `
+      <div class="toilet-timeline-node is-upcoming" aria-label="${nextMonth.month} ${nextMonth.year}, upcoming">
+        <span class="toilet-timeline-month">${nextMonth.month} ${nextMonth.year}</span>
+        <span class="toilet-timeline-dot" aria-hidden="true"></span>
+        <span class="toilet-timeline-count">Construction Underway</span>
+      </div>
+    `;
+  }
+
+  timeline.innerHTML = completedNodes + upcomingNodes;
 
   const completedButtons = Array.from(timeline.querySelectorAll(".toilet-timeline-node.is-complete"));
   let activeIndex = null;
