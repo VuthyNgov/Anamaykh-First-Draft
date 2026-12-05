@@ -171,6 +171,40 @@ const TOILET_PROJECTS = [
         image: "images/toilets/2026-08/toilet-12.webp"
       }
     ]
+  },
+  {
+    month: "September",
+    year: 2026,
+    toilets: [
+      {
+        id: 13,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-09/toilet-13.webp"
+      },
+      {
+        id: 14,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-09/toilet-14.webp"
+      },
+      {
+        id: 15,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-09/toilet-15.webp"
+      },
+      {
+        id: 16,
+        village: "Kiriminun",
+        commune: "Ampil",
+        district: "Prasat Bakong",
+        image: "images/toilets/2026-09/toilet-16.webp"
+      }
+    ]
   }
 ];
 
